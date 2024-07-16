@@ -60,7 +60,7 @@ This is the entry point for interacting with country data. It provides methods t
 
 **Implementation**: `com.dropchop.recyclone.rest.jaxrs.server.localization.LanguageResource`
 
-## API Endpoint
+### API Endpoint
 
 `/public/localization/language`
 
