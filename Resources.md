@@ -1,4 +1,3 @@
-# Resources
 
 ## Country Resource
 

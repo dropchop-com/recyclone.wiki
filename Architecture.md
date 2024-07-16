@@ -1,4 +1,3 @@
-# System Architecture
 
 ![Recyclone architecture](https://raw.githubusercontent.com/dropchop-com/recyclone/4ec9266f62f3b34cc231cdcb3d82eaaf5797033c/docs/img/Recyclone.svg "Architecture")
 
