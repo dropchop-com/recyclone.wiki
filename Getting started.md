@@ -54,3 +54,5 @@ The Quarkus developer console provides a web interface for managing the developm
 When running in development mode (`quarkus:dev`), Quarkus automatically enables the developer console.
 
 Access the developer console through your browser at http://localhost:8080/q/dev.
+
+Access the API endpoint documentation (SwaggerUI) through your browser at http://localhost:8080/api/spec/ui/.
