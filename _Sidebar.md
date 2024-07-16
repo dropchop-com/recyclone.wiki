@@ -1,3 +1,4 @@
+### [Overview](https://github.com/dropchop-com/recyclone/wiki)
 ### [Getting started](https://github.com/dropchop-com/recyclone/wiki/Getting-started)
 ### [Architecture overview](https://github.com/dropchop-com/recyclone/wiki/Architecture)
 ### [Resources](https://github.com/dropchop-com/recyclone/wiki/Resources)
