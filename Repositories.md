@@ -10,7 +10,7 @@ Repositories in the Recyclone system play a critical role in data management by 
 
 # Blaze Repository Implementation
 
-This abstract class implements the CrudRepository interface using Blaze-Persistence, a rich API for JPA criteria queries, to facilitate sophisticated querying and manipulation capabilities.
+This abstract class implements the `CrudRepository` interface using [Blaze-Persistence](https://persistence.blazebit.com/documentation.html), a rich API for JPA criteria queries, to facilitate sophisticated querying and manipulation capabilities.
 
 ## Features
 
