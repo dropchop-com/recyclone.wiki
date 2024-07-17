@@ -9,3 +9,4 @@ This document provides a detailed architectural overview of the Recyclone, which
 3. [Resources](https://github.com/dropchop-com/recyclone/wiki/Resources) - Details the API endpoints and other interfaces available for interacting with the system.
 4. [Services](https://github.com/dropchop-com/recyclone/wiki/Services) - Describes the business logic layer where core functionalities and operations of the application are defined and executed.
 5. [Repositories](https://github.com/dropchop-com/recyclone/wiki/Repositories) - Explains the data access layer responsible for managing interactions with the database and data persistence.
+6. [Entities](https://github.com/dropchop-com/recyclone/wiki/Entities) - Outlines the data models used in the application, detailing their structures, relationships, and roles within the system.

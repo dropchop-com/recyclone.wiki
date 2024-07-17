@@ -4,3 +4,4 @@
 ### [Resources](https://github.com/dropchop-com/recyclone/wiki/Resources)
 ### [Services](https://github.com/dropchop-com/recyclone/wiki/Services)
 ### [Repositories](https://github.com/dropchop-com/recyclone/wiki/Repositories)
+### [Entities](https://github.com/dropchop-com/recyclone/wiki/Entities)
