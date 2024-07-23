@@ -38,10 +38,10 @@ mvn -DskipTests=true clean install
 
 ## 3. Start the Development Environment
 
-After compiling the project, navigate to the `test/quarkus` directory:
+After compiling the project, navigate to the `server/quarkus/integration-tests` directory:
 
 ```
-cd server/quarkus/
+cd server/quarkus/integration-tests
 ```
 
 To start the Quarkus development mode, which includes a live coding feature, run the following command:
