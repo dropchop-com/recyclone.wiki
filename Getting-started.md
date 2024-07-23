@@ -6,6 +6,7 @@ Before you begin, ensure you have the following installed on your machine:
 - **Java JDK 17**: Recyclone is built with Java 17, so you will need this version or later installed to compile and run the project.
 - **Maven**: This project uses Maven for dependency management and build processes.
 - **Git**: For version control, you’ll need Git to clone the project repository.
+- **Quarkus CLI**: Useful for running and managing Quarkus applications.
 
 ## 1. Clone the repository
 
@@ -40,13 +41,13 @@ mvn -DskipTests=true clean install
 After compiling the project, navigate to the `test/quarkus` directory:
 
 ```
-cd test/quarkus
+cd server/quarkus/
 ```
 
 To start the Quarkus development mode, which includes a live coding feature, run the following command:
 
 ```
-./mvnw compile quarkus:dev
+quarkus dev
 ```
 
 The Quarkus developer console provides a web interface for managing the development server. It allows you to see the status of your application, inspect the configuration, and more.
